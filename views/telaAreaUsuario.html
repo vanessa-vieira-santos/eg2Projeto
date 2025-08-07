@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Area Usuario</title>
+    <link rel="stylesheet" href="estiloPagina.css">
+</head>
+<body>
+    <div class="container">
+        <h1> Área do Usuário</h1>
+
+    <header>
+       <img src="../imagens/usuario.png" alt="icone de usuario" width="140" height="120"> 
+    </header>
+
+
+        <div class="user-info">
+            <p><strong>Matrícula:</strong> <span id="matricula">123456</span></p>
+            <p><strong>Nome:</strong> <span id="nome">João da Silva</span></p>
+            <p><strong>Curso:</strong> <span id="curso">Engenharia de Software</span></p>
+        </div>
+
+        <button type="submit">Alterar Senha</button>
+        <button type="submit">Empréstimos</button>
+
+
+    </div>
+
+    <script>
+
+        document.addEventListener('DOMContentLoaded', () => {
+            const userData = {
+                matricula: '123456',
+                nome: 'João da Silva',
+                curso: 'Engenharia de Software'
+            };
+
+            document.getElementById('matricula').textContent = userData.matricula;
+            document.getElementById('nome').textContent = userData.nome;
+            document.getElementById('curso').textContent = userData.curso;
+        });
+    </script>
+</body>
+</html>
+
+
+  

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Renovar Empréstimo</title>
+    <link rel="stylesheet" href="/estiloPagina.css">
+</head>
+<body>
+    <header> 
+        <img src="../imagens/livrosOr.png" alt="Logo da Aplicação" width="490" height="120">
+        <h1>Renovar Empréstimo</h1>
+    </header>
+
+    <main>
+        <section>
+            <form action="/renovarEmprestimo" method="POST">
+                <div>
+                    <label for="emprestimoId">ID do Empréstimo:</label>
+                    <input type="text" id="emprestimoId" name="emprestimoId" required>
+                </div>
+                <div>
+                    <label for="tipoRecurso">Tipo de Recurso:</label>
+                    <input type="text" id="tipoRecurso" name="tipoRecurso">
+                </div>
+                <div>
+                    <label for="numRenovacoes">Num. de Renovações:</label>
+                    <input type="text" id="numRenovacoes" name="numRenovacoes">
+                </div>
+                <div>
+                    <label for="previsaoDevolucao">Previsão Devolução:</label>
+                    <input type="text" id="previsaoDevolucao" name="previsaoDevolucao">
+                </div>
+                <button type="submit">Enviar Renovação</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p><a href="javascript:history.back()">Voltar</a></p>
+    </footer>
+</body>
+</html>

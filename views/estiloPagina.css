@@ -1,0 +1,144 @@
+
+body {
+    font-family: Arial, sans-serif; 
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4; 
+    display: flex;
+    flex-direction: column; 
+    align-items: center; 
+    min-height: 100vh; 
+}
+
+
+.main-header {
+    width: 100%;
+    text-align: center;
+    padding: 20px 0;
+    background-color: #ffffff; 
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1); 
+    margin-bottom: 30px; 
+}
+
+.header-logo {
+    max-width: 190px; 
+    height: auto; 
+}
+
+
+.main-content {
+    background-color: #ffffff;
+    padding: 40px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    max-width: 500px; 
+    width: 90%; 
+    text-align: center;
+    margin-top: auto; 
+    margin-bottom: auto; 
+}
+
+
+.password-change-section h1 {
+    color: #333;
+    margin-bottom: 30px;
+    font-size: 2em; 
+}
+
+.icon-password {
+    max-width: 120px; 
+    height: auto;
+    margin-bottom: 20px;
+}
+
+
+.password-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px; 
+}
+
+.form-group {
+    text-align: left; 
+}
+
+.form-group label {
+    display: block; 
+    margin-bottom: 8px;
+    font-weight: bold;
+    color: #555;
+}
+
+.form-group input[type="text"],
+.form-group input[type="password"] {
+    width: calc(100% - 20px); 
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-size: 1em;
+    box-sizing: border-box; 
+}
+
+
+.form-buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 10px; 
+    margin-top: 25px; 
+}
+
+.button {
+    padding: 12px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1.1em;
+    transition: background-color 0.3s ease; 
+}
+
+.button.primary {
+    background-color: #007bff; 
+    color: white;
+}
+
+.button.primary:hover {
+    background-color: #0056b3; 
+}
+
+.button.secondary {
+    background-color: #6c757d; 
+    color: white;
+}
+
+.button.secondary:hover {
+    background-color: #5a6268; 
+}
+
+
+@media (max-width: 600px) {
+    .main-content {
+        padding: 20px;
+        width: 95%;
+    }
+
+    .main-header {
+        padding: 15px 0;
+    }
+
+    .header-logo {
+        max-width: 150px;
+    }
+
+    .password-change-section h1 {
+        font-size: 1.6em;
+    }
+
+    .icon-password {
+        max-width: 100px;
+    }
+
+    .button {
+        padding: 10px 15px;
+        font-size: 1em;
+    }
+}

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alterar Senha</title>
+    <link rel="stylesheet" href="estiloPagina.css">
+</head>
+<body>
+
+    <header>
+       <img src="../imagens/senha.png" alt="icone de cadastro" width="140" height="120">
+    </header>
+
+    <main>
+        <section>
+            <h1> Alteração de Senha</h1>
+
+  
+            <form action="/esqueceu-senha/alterar-senha" method="POST">
+                <div>
+                    <label for="matricula">Matrícula:</label>
+                    <input type="text" id="matricula" name="matricula" placeholder="Digite sua matrícula" required>
+                </div>
+
+                <div>
+                    <label for="senha">Senha:</label>
+                    <input type="password" id="senha" name="senha" placeholder="Nova senha" required>
+                    <br>
+                    <input type="password" id="senhaConfirmar" name="senhaConfirmar" placeholder="Confirmar senha" required>
+                </div>
+
+                <button type="submit">Alterar Senha</button>
+                <br>
+                <a href="/login">
+                  <button type="button">Cancelar</button>
+                </a>
+            </form>
+        </section>
+    </main>
+</body>
+</html>

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+    <link rel="stylesheet" href="estiloPagina.css">
+</head>
+<body>
+
+    <header>
+        <img src="../imagens/livrosOr.png" alt="Logo da Aplicação" width="190" height="120">
+    </header>
+
+    <main>
+        <section>
+            <img src="../imagens/iconePerfil.jpg" alt="icone de Perfil" width="122" height="122"> 
+            
+            <form action="/login" method="POST">
+                <div>
+                    <label for="matricula">Matrícula:</label>
+                    <input type="text" id="matricula" name="matricula" placeholder="Digite sua matrícula" required>
+                </div>
+                <div>
+                    <label for="senha">Senha:</label>
+                    <input type="password" id="senha" name="senha" placeholder="Digite sua senha" required>
+                </div>
+                <button type="submit">Login</button>
+                <p>
+                  <form action="/login" method="get">
+                    <a href="/esqueceu-senha">Esqueceu sua senha?</a> 
+                  </form>
+                </p>
+                <p>
+                    Não tem uma conta? <a href="/login/cadastro">Inscreva-se</a>
+                </p>
+          
+            </form>
+        </section>
+    </main>
+</body>
+</html>
+
